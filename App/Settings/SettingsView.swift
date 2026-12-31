@@ -23,10 +23,12 @@ struct SettingsView: View {
                         }
                     }
                 }
-                Text("Point this at a dotfiles repository to keep presets in version control. "
-                    + "DOCKWIZARD_PRESETS_DIR overrides this for the command line tool.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                Text(
+                    "Point this at a dotfiles repository to keep presets in version control. "
+                        + "DOCKWIZARD_PRESETS_DIR overrides this for the command line tool."
+                )
+                .font(.caption)
+                .foregroundStyle(.secondary)
             }
 
             Section("Applying") {
