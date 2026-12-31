@@ -20,9 +20,9 @@ public struct SystemApplicationLocator: ApplicationLocator {
 
     public func url(forBundleIdentifier bundleID: String) -> URL? {
         #if canImport(AppKit)
-            return NSWorkspace.shared.urlForApplication(withBundleIdentifier: bundleID)
+            NSWorkspace.shared.urlForApplication(withBundleIdentifier: bundleID)
         #else
-            return nil
+            nil
         #endif
     }
 

@@ -32,7 +32,7 @@ struct PresetDocumentTests {
         }
     }
 
-    @Test func rejectsANewerSchemaOutright() throws {
+    @Test func rejectsANewerSchemaOutright() {
         let error = #expect(throws: PresetError.self) {
             try PresetDocument.load(data: data(#"{ "schemaVersion": 99, "apps": [], "others": [] }"#))
         }
